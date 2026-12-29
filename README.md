@@ -1,8 +1,5 @@
 - 👋 Hi, I’m @zeynnyk
-- 👀 I’m interested in art , philospohy , physics and currently programming
-- 🌱 I’m currently learning fronted development so i started to learn html
-- 💞️ I’m looking to collaborate 
-- 📫 How to reach me = here is my e mail "zeyapp@hotmail.com"
+
   
 
 <!---
